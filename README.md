@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Anusha Eeti
 
-<!--
-**anusha-eeti/anusha-eeti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI/ML Engineer focused on LLMs, RAG, AI Agents, LangChain/LangGraph, FastAPI, and AWS/Azure. Based in Arkansas, US.
 
-Here are some ideas to get you started:
+Microsoft Certified: Azure AI Engineer Associate (AI-102)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+- Python, SQL
+- NLP, LLMs, RAG, AI Agents
+- LangChain/LangGraph
+- FastAPI
+- Vector databases
+- AWS, Azure
+- Docker, Kubernetes
+- MLflow
+- TensorFlow, PyTorch, Hugging Face
+
+## Portfolio Projects
+
+- [rag-document-qa](https://github.com/anusha-eeti/rag-document-qa) — RAG document Q&A demo using LangChain, vector search, and FastAPI.
+- [ai-agent-workflow](https://github.com/anusha-eeti/ai-agent-workflow) — LangGraph AI agent workflow demo with tool use and evaluation.
+- [ml-inference-api](https://github.com/anusha-eeti/ml-inference-api) — ML inference API demo using Python, FastAPI, Docker, Redis caching, and MLflow.
